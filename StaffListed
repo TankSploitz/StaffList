@@ -1,0 +1,5 @@
+local editorlist = {"atank1","worldcrasher"} -- This should really be updated to use userID
+local secretAdminList = {}
+local juniorEditors = {}
+local adminlist = {}
+local modlist = {}
